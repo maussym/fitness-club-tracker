@@ -1,0 +1,326 @@
+
+Q01 Daily progress
+{
+  goal: 8000,
+  steps: 8774
+}
+
+Q02 Saved plans
+{
+  name: 'Aigerim Omarova',
+  planIds: [
+    'P0084'
+  ]
+}
+
+Q03 Routine
+{
+  title: 'Full body foundations',
+  exercises: [
+    {
+      name: 'Goblet squat',
+      sets: 3,
+      reps: 10
+    },
+    {
+      name: 'Dumbbell row',
+      sets: 3,
+      reps: 12
+    },
+    {
+      name: 'Incline push-up',
+      sets: 2,
+      reps: 8
+    }
+  ]
+}
+
+Q04 High goals
+[
+  {
+    name: 'Aigerim Nurgalieva',
+    stepGoal: 12000
+  },
+  {
+    name: 'Alina Akhmetova',
+    stepGoal: 12000
+  },
+  {
+    name: 'Alina Zhaksylyk',
+    stepGoal: 12000
+  }
+]
+
+Q05 Sessions of 30 to 45 minutes
+[
+  {
+    _id: 'W018265',
+    durationMin: 45
+  },
+  {
+    _id: 'W018267',
+    durationMin: 30
+  },
+  {
+    _id: 'W018268',
+    durationMin: 30
+  }
+]
+
+Q06 Hard sessions
+[
+  {
+    _id: 'W018266',
+    durationMin: 60,
+    effort: 8
+  },
+  {
+    _id: 'W018317',
+    durationMin: 50,
+    effort: 9
+  },
+  {
+    _id: 'W018319',
+    durationMin: 50,
+    effort: 8
+  }
+]
+
+Q07 Starter or mobility plans
+[
+  {
+    title: 'Endurance Basics with Aliya',
+    level: 'beginner'
+  },
+  {
+    title: 'Endurance Basics with Amir',
+    level: 'beginner'
+  },
+  {
+    title: 'Endurance Basics with Marat',
+    level: 'beginner'
+  }
+]
+
+Q08 Trainers
+[
+  {
+    name: 'Aida Nurlan',
+    specialty: 'strength'
+  },
+  {
+    name: 'Arman Akim',
+    specialty: 'strength'
+  },
+  {
+    name: 'Aru Baimukhan',
+    specialty: 'strength'
+  },
+  {
+    name: 'Askar Rakhim',
+    specialty: 'mobility'
+  },
+  {
+    name: 'Dana Malik',
+    specialty: 'mobility'
+  },
+  {
+    name: 'Daniyar Omar',
+    specialty: 'strength'
+  },
+  {
+    name: 'Dias Karimov',
+    specialty: 'strength'
+  },
+  {
+    name: 'Kamila Toleu',
+    specialty: 'mobility'
+  }
+]
+
+Q09 Other levels
+36
+
+Q10 Saved P0084
+[
+  {
+    name: 'Aigerim Omarova',
+    planIds: [
+      'P0084'
+    ]
+  },
+  {
+    name: 'Alua Bekova',
+    planIds: [
+      'P0084'
+    ]
+  },
+  {
+    name: 'Alua Nurgalieva',
+    planIds: [
+      'P0084'
+    ]
+  }
+]
+
+Q11 Squat prescriptions
+[
+  {
+    title: 'Strength Circuit with Aida',
+    exercises: [
+      {
+        name: 'Goblet squat',
+        sets: 3,
+        reps: 12
+      }
+    ]
+  },
+  {
+    title: 'Strength Morning with Aida',
+    exercises: [
+      {
+        name: 'Goblet squat',
+        sets: 4,
+        reps: 12
+      }
+    ]
+  },
+  {
+    title: 'Strength Challenge with Aida',
+    exercises: [
+      {
+        name: 'Goblet squat',
+        sets: 5,
+        reps: 12
+      }
+    ]
+  }
+]
+
+Q12 Workout history
+[
+  {
+    plan: {
+      title: 'Full body foundations'
+    },
+    finishedAt: ISODate('2026-12-07T13:59:00.000Z')
+  },
+  {
+    plan: {
+      title: 'Full body foundations'
+    },
+    finishedAt: ISODate('2026-12-05T13:18:00.000Z')
+  }
+]
+
+Q13 Sessions for P0084
+27
+
+Q14 Days above or at goal
+8
+
+Q15 First week
+301
+
+Q16 Lower goals
+[
+  {
+    name: 'Alua Bekova',
+    stepGoal: 5000,
+    planIds: [
+      'P0084'
+    ]
+  },
+  {
+    name: 'Alua Sultanova',
+    stepGoal: 5000,
+    planIds: [
+      'P0095',
+      'P0102'
+    ]
+  },
+  {
+    name: 'Alua Zhaksylyk',
+    stepGoal: 5000,
+    planIds: [
+      'P0095',
+      'P0064',
+      'P0066'
+    ]
+  }
+]
+
+Q17 Create one
+{
+  acknowledged: true,
+  insertedId: 'M9901'
+}
+
+Q18 Create two
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': 'M9902',
+    '1': 'M9903'
+  }
+}
+
+Q19 Change goal
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+Q20 Raise two goals
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 2,
+  modifiedCount: 2,
+  upsertedCount: 0
+}
+
+Q21 Save plan
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+Q22 Updated profiles
+[
+  {
+    _id: 'M9901',
+    stepGoal: 8000,
+    planIds: [
+      'P0084'
+    ]
+  },
+  {
+    _id: 'M9902',
+    stepGoal: 7500,
+    planIds: []
+  },
+  {
+    _id: 'M9903',
+    stepGoal: 7500,
+    planIds: []
+  }
+]
+
+Q23 Delete one
+{
+  acknowledged: true,
+  deletedCount: 1
+}
+
+Q24 Delete two
+{
+  acknowledged: true,
+  deletedCount: 2
+}
