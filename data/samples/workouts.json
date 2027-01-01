@@ -1,0 +1,13 @@
+{
+  "_id": "W018264",
+  "memberId": "M1042",
+  "plan": {
+    "id": "P0084",
+    "title": "Full body foundations"
+  },
+  "finishedAt": {
+    "$date": "2027-01-11T12:40:00Z"
+  },
+  "durationMin": 35,
+  "effort": 6
+}

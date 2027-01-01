@@ -1,0 +1,21 @@
+digraph schema {
+graph [layout=neato, splines=line, overlap=true, outputorder=edgesfirst, pad="0.05", bgcolor=white, dpi=320];
+node [shape=plain, fontname="Times New Roman,",fontsize=12];
+edge [penwidth=1.15, color="#202020", arrowsize=0.68];
+t [pos="82,284!",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="#e8e8e8"><B>trainers</B></TD></TR><HR/><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="white">_id, name, specialty, active</TD></TR></TABLE>>];
+p [pos="82,155!",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="#e8e8e8"><B>plans</B></TD></TR><HR/><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="white">_id, title, level, trainerId</TD></TR><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="white">exercises[1..12]</TD></TR><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="white">{ name, sets, reps }</TD></TR></TABLE>>];
+a [pos="400,284!",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="#e8e8e8"><B>dailyActivity</B></TD></TR><HR/><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="white">_id, memberId, day, goal</TD></TR><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="white">hours[24], steps, revision</TD></TR></TABLE>>];
+m [pos="400,155!",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="#e8e8e8"><B>members</B></TD></TR><HR/><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="white">_id, name, email, stepGoal</TD></TR><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="white">planIds[0..3]</TD></TR></TABLE>>];
+w [pos="400,23!",label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1"><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="#e8e8e8"><B>workouts</B></TD></TR><HR/><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="white">_id, memberId, finishedAt</TD></TR><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="white">durationMin, effort</TD></TR><TR><TD ALIGN="CENTER" WIDTH="158" HEIGHT="20" BGCOLOR="white">plan { id, title }</TD></TR></TABLE>>];
+p -> t [arrowhead=normal];
+m -> p [arrowhead=normal];
+w -> m [arrowhead=normal];
+a -> m [arrowhead=normal];
+w -> p [arrowhead=normal];
+lab14 [pos="82,224!",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1" BGCOLOR="white"><TR><TD>trainerId to _id</TD></TR><TR><TD>N to 1</TD></TR></TABLE>>];
+lab15 [pos="400,219!",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1" BGCOLOR="white"><TR><TD>memberId to _id</TD></TR><TR><TD>N to 1</TD></TR></TABLE>>];
+lab16 [pos="400,94!",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1" BGCOLOR="white"><TR><TD>memberId to _id</TD></TR><TR><TD>N to 1</TD></TR></TABLE>>];
+lab17 [pos="241,155!",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1" BGCOLOR="white"><TR><TD>planIds[] to _id</TD></TR><TR><TD>M to N</TD></TR></TABLE>>];
+lab18 [pos="241,85!",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1" BGCOLOR="white"><TR><TD>plan.id to _id</TD></TR><TR><TD>N to 1</TD></TR></TABLE>>];
+lab19 [pos="82,30!",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="1" BGCOLOR="white"><TR><TD>Each prescription sits</TD></TR><TR><TD>inside one plan.</TD></TR></TABLE>>];
+}

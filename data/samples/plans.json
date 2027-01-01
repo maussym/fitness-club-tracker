@@ -1,0 +1,23 @@
+{
+  "_id": "P0084",
+  "trainerId": "T0012",
+  "title": "Full body foundations",
+  "level": "beginner",
+  "exercises": [
+    {
+      "name": "Goblet squat",
+      "sets": 3,
+      "reps": 10
+    },
+    {
+      "name": "Dumbbell row",
+      "sets": 3,
+      "reps": 12
+    },
+    {
+      "name": "Incline push-up",
+      "sets": 2,
+      "reps": 8
+    }
+  ]
+}
